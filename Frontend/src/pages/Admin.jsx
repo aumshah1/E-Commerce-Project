@@ -3,7 +3,7 @@ import AdminProducts from './AdminProducts.jsx'
 import AdminOrders from './AdminOrders.jsx'
 import { api } from '../api'
 
-export default function Admin() {
+export default function Admin() {   
   const [tab, setTab] = useState('products')
   const [token, setToken] = useState('')
   const [form, setForm] = useState({ username: 'Aum Shah', password: 'bobby26' })
