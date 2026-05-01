@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { api, absoluteUrl } from '../api'
+import { api, absoluteUrl } from '../api'   
 
 export default function AdminOrders() {
   const [orders, setOrders] = useState([])
